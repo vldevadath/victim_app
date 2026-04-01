@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "665718000158",
+    "project_id": "fcm-ssrf-test",
+    "storage_bucket": "fcm-ssrf-test.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665718000158:android:78abf69a98e27512e97c0f",
+        "android_client_info": {
+          "package_name": "com.victim.testapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-5ST5CMl3e8ZVhqNW12wc9UKhVmDGs2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,291 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.victim.testapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:5:5-67
+11-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:6:5-79
+12-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+13-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:7:5-77
+13-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:7:22-74
+14    <uses-permission android:name="android.permission.WAKE_LOCK" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+14-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:24:5-68
+14-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:24:22-65
+15    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+15-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:26:5-82
+15-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:26:22-79
+16
+17    <permission
+17-->[androidx.core:core:1.9.0] /Users/devadathvl/.gradle/caches/transforms-3/b65ad5a76bcb85fcb689395e524b401a/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+18        android:name="com.victim.testapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+18-->[androidx.core:core:1.9.0] /Users/devadathvl/.gradle/caches/transforms-3/b65ad5a76bcb85fcb689395e524b401a/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+19        android:protectionLevel="signature" />
+19-->[androidx.core:core:1.9.0] /Users/devadathvl/.gradle/caches/transforms-3/b65ad5a76bcb85fcb689395e524b401a/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+20
+21    <uses-permission android:name="com.victim.testapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+21-->[androidx.core:core:1.9.0] /Users/devadathvl/.gradle/caches/transforms-3/b65ad5a76bcb85fcb689395e524b401a/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+21-->[androidx.core:core:1.9.0] /Users/devadathvl/.gradle/caches/transforms-3/b65ad5a76bcb85fcb689395e524b401a/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+22
+23    <application
+23-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:9:5-24:19
+24        android:allowBackup="true"
+24-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:10:9-35
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.9.0] /Users/devadathvl/.gradle/caches/transforms-3/b65ad5a76bcb85fcb689395e524b401a/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:icon="@android:drawable/sym_def_app_icon"
+28-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:11:9-58
+29        android:label="VictimApp"
+29-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:12:9-34
+30        android:roundIcon="@android:drawable/sym_def_app_icon"
+30-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:13:9-63
+31        android:theme="@android:style/Theme.Light" >
+31-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:14:9-51
+32        <activity
+32-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:16:9-23:20
+33            android:name="com.victim.testapp.MainActivity"
+33-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:17:13-41
+34            android:exported="true" >
+34-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:18:13-36
+35            <intent-filter>
+35-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:19:13-22:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:20:17-69
+36-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:20:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:21:17-77
+38-->/Users/devadathvl/Documents/Bug_bounty/poc/SSRF_firebase_sdk/VictimApp/app/src/main/AndroidManifest.xml:21:27-74
+39            </intent-filter>
+40        </activity>
+41
+42        <receiver
+42-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:29:9-40:20
+43            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+43-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:30:13-78
+44            android:exported="true"
+44-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:31:13-36
+45            android:permission="com.google.android.c2dm.permission.SEND" >
+45-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:32:13-73
+46            <intent-filter>
+46-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:33:13-35:29
+47                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+47-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:34:17-81
+47-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:34:25-78
+48            </intent-filter>
+49
+50            <meta-data
+50-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:37:13-39:40
+51                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+51-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:38:17-92
+52                android:value="true" />
+52-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:39:17-37
+53        </receiver>
+54        <!--
+55             FirebaseMessagingService performs security checks at runtime,
+56             but set to not exported to explicitly avoid allowing another app to call it.
+57        -->
+58        <service
+58-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:46:9-53:19
+59            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+59-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:47:13-82
+60            android:directBootAware="true"
+60-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:48:13-43
+61            android:exported="false" >
+61-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:49:13-37
+62            <intent-filter android:priority="-500" >
+62-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:50:13-52:29
+62-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:50:28-51
+63                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+63-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:51:17-78
+63-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:51:25-75
+64            </intent-filter>
+65        </service>
+66        <service
+66-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:54:9-63:19
+67            android:name="com.google.firebase.components.ComponentDiscoveryService"
+67-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:55:13-84
+68            android:directBootAware="true"
+68-->[com.google.firebase:firebase-common:20.4.2] /Users/devadathvl/.gradle/caches/transforms-3/d6b357e561aa2e5d2d71ebc5677dd461/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:32:13-43
+69            android:exported="false" >
+69-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:56:13-37
+70            <meta-data
+70-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:57:13-59:85
+71                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+71-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:58:17-122
+72                android:value="com.google.firebase.components.ComponentRegistrar" />
+72-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:59:17-82
+73            <meta-data
+73-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:60:13-62:85
+74                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+74-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:61:17-119
+75                android:value="com.google.firebase.components.ComponentRegistrar" />
+75-->[com.google.firebase:firebase-messaging:23.4.1] /Users/devadathvl/.gradle/caches/transforms-3/96d40a26204921a2553d17f477457a09/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:62:17-82
+76            <meta-data
+76-->[com.google.firebase:firebase-datatransport:18.1.7] /Users/devadathvl/.gradle/caches/transforms-3/7beb6f5aa8cf1b18fce6ed26e9530a72/transformed/jetified-firebase-datatransport-18.1.7/AndroidManifest.xml:27:13-29:85
+77                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+77-->[com.google.firebase:firebase-datatransport:18.1.7] /Users/devadathvl/.gradle/caches/transforms-3/7beb6f5aa8cf1b18fce6ed26e9530a72/transformed/jetified-firebase-datatransport-18.1.7/AndroidManifest.xml:28:17-115
+78                android:value="com.google.firebase.components.ComponentRegistrar" />
+78-->[com.google.firebase:firebase-datatransport:18.1.7] /Users/devadathvl/.gradle/caches/transforms-3/7beb6f5aa8cf1b18fce6ed26e9530a72/transformed/jetified-firebase-datatransport-18.1.7/AndroidManifest.xml:29:17-82
+79            <meta-data
+79-->[com.google.firebase:firebase-installations:17.2.0] /Users/devadathvl/.gradle/caches/transforms-3/d371144da518f1baee2043d19be87b38/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:15:13-17:85
+80                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+80-->[com.google.firebase:firebase-installations:17.2.0] /Users/devadathvl/.gradle/caches/transforms-3/d371144da518f1baee2043d19be87b38/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:16:17-130
+81                android:value="com.google.firebase.components.ComponentRegistrar" />
+81-->[com.google.firebase:firebase-installations:17.2.0] /Users/devadathvl/.gradle/caches/transforms-3/d371144da518f1baee2043d19be87b38/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:17:17-82
+82            <meta-data
+82-->[com.google.firebase:firebase-installations:17.2.0] /Users/devadathvl/.gradle/caches/transforms-3/d371144da518f1baee2043d19be87b38/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:18:13-20:85
+83                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+83-->[com.google.firebase:firebase-installations:17.2.0] /Users/devadathvl/.gradle/caches/transforms-3/d371144da518f1baee2043d19be87b38/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:19:17-127
+84                android:value="com.google.firebase.components.ComponentRegistrar" />
+84-->[com.google.firebase:firebase-installations:17.2.0] /Users/devadathvl/.gradle/caches/transforms-3/d371144da518f1baee2043d19be87b38/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:20:17-82
+85            <meta-data
+85-->[com.google.firebase:firebase-common-ktx:20.4.2] /Users/devadathvl/.gradle/caches/transforms-3/a33af84c1fa8e9038f53110ef35709dc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:12:13-14:85
+86                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+86-->[com.google.firebase:firebase-common-ktx:20.4.2] /Users/devadathvl/.gradle/caches/transforms-3/a33af84c1fa8e9038f53110ef35709dc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:13:17-116
+87                android:value="com.google.firebase.components.ComponentRegistrar" />
+87-->[com.google.firebase:firebase-common-ktx:20.4.2] /Users/devadathvl/.gradle/caches/transforms-3/a33af84c1fa8e9038f53110ef35709dc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:14:17-82
+88            <meta-data
+88-->[com.google.firebase:firebase-common:20.4.2] /Users/devadathvl/.gradle/caches/transforms-3/d6b357e561aa2e5d2d71ebc5677dd461/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:35:13-37:85
+89                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+89-->[com.google.firebase:firebase-common:20.4.2] /Users/devadathvl/.gradle/caches/transforms-3/d6b357e561aa2e5d2d71ebc5677dd461/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:36:17-109
+90                android:value="com.google.firebase.components.ComponentRegistrar" />
+90-->[com.google.firebase:firebase-common:20.4.2] /Users/devadathvl/.gradle/caches/transforms-3/d6b357e561aa2e5d2d71ebc5677dd461/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:37:17-82
+91        </service>
+92        <service
+92-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/devadathvl/.gradle/caches/transforms-3/2a653449113e5310e9bfcc30edafe441/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:28:9-34:19
+93            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+93-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/devadathvl/.gradle/caches/transforms-3/2a653449113e5310e9bfcc30edafe441/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:29:13-103
+94            android:exported="false" >
+94-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/devadathvl/.gradle/caches/transforms-3/2a653449113e5310e9bfcc30edafe441/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:30:13-37
+95            <meta-data
+95-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/devadathvl/.gradle/caches/transforms-3/2a653449113e5310e9bfcc30edafe441/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:31:13-33:39
+96                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+96-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/devadathvl/.gradle/caches/transforms-3/2a653449113e5310e9bfcc30edafe441/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:32:17-94
+97                android:value="cct" />
+97-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/devadathvl/.gradle/caches/transforms-3/2a653449113e5310e9bfcc30edafe441/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:33:17-36
+98        </service>
+99        <service
+99-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/devadathvl/.gradle/caches/transforms-3/698260d6136d1e04a54661abaa047e33/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:26:9-30:19
+100            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+100-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/devadathvl/.gradle/caches/transforms-3/698260d6136d1e04a54661abaa047e33/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:27:13-117
+101            android:exported="false"
+101-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/devadathvl/.gradle/caches/transforms-3/698260d6136d1e04a54661abaa047e33/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:28:13-37
+102            android:permission="android.permission.BIND_JOB_SERVICE" >
+102-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/devadathvl/.gradle/caches/transforms-3/698260d6136d1e04a54661abaa047e33/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:29:13-69
+103        </service>
+104
+105        <receiver
+105-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/devadathvl/.gradle/caches/transforms-3/698260d6136d1e04a54661abaa047e33/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:32:9-34:40
+106            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+106-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/devadathvl/.gradle/caches/transforms-3/698260d6136d1e04a54661abaa047e33/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:33:13-132
+107            android:exported="false" />
+107-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/devadathvl/.gradle/caches/transforms-3/698260d6136d1e04a54661abaa047e33/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:34:13-37
+108
+109        <provider
+109-->[com.google.firebase:firebase-common:20.4.2] /Users/devadathvl/.gradle/caches/transforms-3/d6b357e561aa2e5d2d71ebc5677dd461/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:23:9-28:39
+110            android:name="com.google.firebase.provider.FirebaseInitProvider"
+110-->[com.google.firebase:firebase-common:20.4.2] /Users/devadathvl/.gradle/caches/transforms-3/d6b357e561aa2e5d2d71ebc5677dd461/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:24:13-77
+111            android:authorities="com.victim.testapp.firebaseinitprovider"
+111-->[com.google.firebase:firebase-common:20.4.2] /Users/devadathvl/.gradle/caches/transforms-3/d6b357e561aa2e5d2d71ebc5677dd461/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:25:13-72
+112            android:directBootAware="true"
+112-->[com.google.firebase:firebase-common:20.4.2] /Users/devadathvl/.gradle/caches/transforms-3/d6b357e561aa2e5d2d71ebc5677dd461/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:26:13-43
+113            android:exported="false"
+113-->[com.google.firebase:firebase-common:20.4.2] /Users/devadathvl/.gradle/caches/transforms-3/d6b357e561aa2e5d2d71ebc5677dd461/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:27:13-37
+114            android:initOrder="100" />
+114-->[com.google.firebase:firebase-common:20.4.2] /Users/devadathvl/.gradle/caches/transforms-3/d6b357e561aa2e5d2d71ebc5677dd461/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:28:13-36
+115
+116        <activity
+116-->[com.google.android.gms:play-services-base:18.0.1] /Users/devadathvl/.gradle/caches/transforms-3/44cb9a223205c30770c24f6faa2dc323/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:20:9-22:45
+117            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+117-->[com.google.android.gms:play-services-base:18.0.1] /Users/devadathvl/.gradle/caches/transforms-3/44cb9a223205c30770c24f6faa2dc323/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:20:19-85
+118            android:exported="false"
+118-->[com.google.android.gms:play-services-base:18.0.1] /Users/devadathvl/.gradle/caches/transforms-3/44cb9a223205c30770c24f6faa2dc323/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:22:19-43
+119            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+119-->[com.google.android.gms:play-services-base:18.0.1] /Users/devadathvl/.gradle/caches/transforms-3/44cb9a223205c30770c24f6faa2dc323/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:21:19-78
+120
+121        <provider
+121-->[androidx.emoji2:emoji2:1.2.0] /Users/devadathvl/.gradle/caches/transforms-3/e429cf4c4c45964e7d9c837e64f12ad1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+122            android:name="androidx.startup.InitializationProvider"
+122-->[androidx.emoji2:emoji2:1.2.0] /Users/devadathvl/.gradle/caches/transforms-3/e429cf4c4c45964e7d9c837e64f12ad1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+123            android:authorities="com.victim.testapp.androidx-startup"
+123-->[androidx.emoji2:emoji2:1.2.0] /Users/devadathvl/.gradle/caches/transforms-3/e429cf4c4c45964e7d9c837e64f12ad1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+124            android:exported="false" >
+124-->[androidx.emoji2:emoji2:1.2.0] /Users/devadathvl/.gradle/caches/transforms-3/e429cf4c4c45964e7d9c837e64f12ad1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+125            <meta-data
+125-->[androidx.emoji2:emoji2:1.2.0] /Users/devadathvl/.gradle/caches/transforms-3/e429cf4c4c45964e7d9c837e64f12ad1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+126                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+126-->[androidx.emoji2:emoji2:1.2.0] /Users/devadathvl/.gradle/caches/transforms-3/e429cf4c4c45964e7d9c837e64f12ad1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+127                android:value="androidx.startup" />
+127-->[androidx.emoji2:emoji2:1.2.0] /Users/devadathvl/.gradle/caches/transforms-3/e429cf4c4c45964e7d9c837e64f12ad1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+128            <meta-data
+128-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/devadathvl/.gradle/caches/transforms-3/dc055655f2a8c664699abe01cf0da93a/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+129                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+129-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/devadathvl/.gradle/caches/transforms-3/dc055655f2a8c664699abe01cf0da93a/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+130                android:value="androidx.startup" />
+130-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/devadathvl/.gradle/caches/transforms-3/dc055655f2a8c664699abe01cf0da93a/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+131            <meta-data
+131-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+132                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+133                android:value="androidx.startup" />
+133-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+134        </provider>
+135
+136        <meta-data
+136-->[com.google.android.gms:play-services-basement:18.1.0] /Users/devadathvl/.gradle/caches/transforms-3/13598dba3a976d367bd49e64555ecf6e/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:21:9-23:69
+137            android:name="com.google.android.gms.version"
+137-->[com.google.android.gms:play-services-basement:18.1.0] /Users/devadathvl/.gradle/caches/transforms-3/13598dba3a976d367bd49e64555ecf6e/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:22:13-58
+138            android:value="@integer/google_play_services_version" />
+138-->[com.google.android.gms:play-services-basement:18.1.0] /Users/devadathvl/.gradle/caches/transforms-3/13598dba3a976d367bd49e64555ecf6e/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:23:13-66
+139
+140        <receiver
+140-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+141            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+141-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+142            android:directBootAware="false"
+142-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+143            android:enabled="true"
+143-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+144            android:exported="true"
+144-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+145            android:permission="android.permission.DUMP" >
+145-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+146            <intent-filter>
+146-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+147                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+147-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+147-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+148            </intent-filter>
+149            <intent-filter>
+149-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+150                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+150-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+150-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+151            </intent-filter>
+152            <intent-filter>
+152-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+153                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+153-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+153-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+154            </intent-filter>
+155            <intent-filter>
+155-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+156                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+156-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+156-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/devadathvl/.gradle/caches/transforms-3/372f031fcb988288492ff9dd49164245/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+157            </intent-filter>
+158        </receiver>
+159    </application>
+160
+161</manifest>

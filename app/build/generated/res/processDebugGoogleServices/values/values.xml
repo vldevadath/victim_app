@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">665718000158</string>
+    <string name="google_api_key" translatable="false">AIzaSyB-5ST5CMl3e8ZVhqNW12wc9UKhVmDGs2I</string>
+    <string name="google_app_id" translatable="false">1:665718000158:android:78abf69a98e27512e97c0f</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyB-5ST5CMl3e8ZVhqNW12wc9UKhVmDGs2I</string>
+    <string name="google_storage_bucket" translatable="false">fcm-ssrf-test.firebasestorage.app</string>
+    <string name="project_id" translatable="false">fcm-ssrf-test</string>
+</resources>
